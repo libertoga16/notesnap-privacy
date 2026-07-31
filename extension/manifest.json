@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "NoteSnap: notas y capturas en vídeos",
+  "version": "1.0.0",
+  "description": "Toma notas mientras ves vídeos: captura el fotograma con su timestamp y exporta tus apuntes a Markdown o PDF. 100% local.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "downloads"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "NoteSnap: tus notas de vídeo",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "capture-frame": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Capturar fotograma del vídeo"
+    },
+    "capture-with-note": {
+      "suggested_key": {
+        "default": "Alt+Shift+N"
+      },
+      "description": "Capturar con nota rápida"
+    }
+  }
+}

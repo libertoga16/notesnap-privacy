@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>NoteSnap</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="24" height="24">
+    <h1>NoteSnap</h1>
+    <span id="proBadge" class="badge hidden">PRO</span>
+    <button id="upgradeBtn" class="upgrade hidden" title="Pago único: desbloquea PDF, GIF y atajos extra">✨ Hazte Pro</button>
+  </header>
+
+  <div id="pageInfo" class="page-info">
+    <span id="pageTitle" class="page-title">Cargando…</span>
+    <span id="count" class="count"></span>
+  </div>
+
+  <div class="actions">
+    <button id="captureBtn" class="btn primary">📸 Capturar fotograma</button>
+    <button id="gifBtn" class="btn" title="Graba ~3 segundos del vídeo como GIF (Pro)">
+      🎞️ GIF 3s <span class="lock" data-lock>🔒</span>
+    </button>
+  </div>
+
+  <div id="status" class="status hidden"></div>
+
+  <ul id="list" class="list"></ul>
+
+  <div id="empty" class="empty">
+    <p>📭 Aún no hay capturas en esta página.</p>
+    <p>Reproduce un vídeo y pulsa <strong>Capturar fotograma</strong> o usa
+      <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>.</p>
+  </div>
+
+  <footer>
+    <button id="exportMd" class="btn small">⬇️ Markdown</button>
+    <button id="exportPdf" class="btn small" title="Exportación a PDF (Pro)">
+      ⬇️ PDF <span class="lock" data-lock>🔒</span>
+    </button>
+    <button id="clearAll" class="btn small danger" title="Borrar todas las capturas de esta página">🗑️</button>
+  </footer>
+
+  <div id="proCta" class="pro-cta hidden">
+    ✨ <strong>NoteSnap Pro</strong> — pago único: exporta a PDF, graba GIFs y
+    captura con nota rápida (<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>).
+    <button id="proCtaBtn">Desbloquear</button>
+  </div>
+
+  <div id="viewer" class="viewer hidden" title="Clic para cerrar">
+    <img id="viewerImg" alt="Captura ampliada">
+  </div>
+
+  <script src="../lib/ExtPay.js"></script>
+  <script src="../lib/gif.js"></script>
+  <script src="../lib/jspdf.umd.min.js"></script>
+  <script src="../lib/pdf-fonts.js"></script>
+  <script src="../common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

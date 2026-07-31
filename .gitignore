@@ -1,0 +1,10 @@
+# Artefactos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Node (por si en el futuro se añaden dependencias)
+node_modules/
+
+# El zip es un artefacto de build; se regenera con: node empaquetar.js
+# Se deja versionado a propósito para tener el paquete listo para subir.
